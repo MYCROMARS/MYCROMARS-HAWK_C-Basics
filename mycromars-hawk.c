@@ -77,9 +77,9 @@ int main()
         // Wrong number, not 1...10
         if (menu < 0 || menu > 10){
             // Output
-            printf("\nInput is wrong, not 1...10\n\n");
+            printf("\nInput is wrong, not 0...10\n\n");
 
-            // Jump to start
+            // Go to
             goto mainMenu;
         }
         // Switch-case statement
@@ -141,7 +141,7 @@ int main()
 
             default:
                     // Output
-                    printf("Input is not a number 1...10\n\n");
+                    printf("Input is not a number 0...10\n\n");
                     break;
         }
     }
@@ -152,7 +152,7 @@ int main()
         // function: Catch invalid input
         scanString0();
 
-        // Jump to start
+        // Go to
         goto mainMenu;
     }
 
@@ -160,6 +160,6 @@ int main()
     menu = 0;
     menuB = 0;
 
-    // Jump to start
+    // Go to
     goto mainMenu;
 }
