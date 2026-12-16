@@ -3,7 +3,7 @@
 # Kompilierte Programme (Windows & macOS/Linux)
 *.exe
 *.out
-mycromars_hawk
+mycromars-hawk
 
 # Debug- und Objektdateien
 *.o
